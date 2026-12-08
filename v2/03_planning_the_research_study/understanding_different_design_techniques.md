@@ -1,3 +1,4 @@
+<img width="482" height="96" alt="The-spectrum-of-the-accomodations-dimension" src="https://github.com/user-attachments/assets/bbea3256-4b5c-4bd5-b8d5-eb4d997d89f3" />
 # Understanding Different Design Techniques
 This page is to help you decide which design technique would best suit your design session.
 
@@ -67,45 +68,45 @@ Refers to how much expertise a participant needs to participate in the activity.
 
 _**Note: This may also go hand-in-hand with accommodation for special need participants**_ 
 
-![Spectrum of Experience](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig1/AS:299361100681218@1448384656547/The-spectrum-of-the-partner-experience-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-partner-experience-dimension" src="https://github.com/user-attachments/assets/46067baf-8218-4056-99c9-a7786c48393f" />
 
 ##### Need for Accommodation
 Refers to the age and cognitive ability of the participants. This will determine wether or not you may need to modify your technique of choice so that it will better suit their needs so they can be properly included. 
 
 _***Note: This is especially important for special need participants and may affect other criteria in FACIT PD**_ 
 
-![Spectrum of Accommodation](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig3/AS:299361100681220@1448384656661/The-spectrum-of-the-design-space-dimension.png)
+<img width="482" height="96" alt="The-spectrum-of-the-accomodations-dimension" src="https://github.com/user-attachments/assets/f4002373-707f-416e-969e-d4256cd6799a" />
 
 ##### Design Space
 Refers to how specifically the design problem is defined. Non specific problems means the design space can be a variety of things like computer-based, app design or technology.
 
-![Spectrum of Design Space](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig5/AS:299361100681223@1448384656758/The-spectrum-of-the-cost-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-design-space-dimension" src="https://github.com/user-attachments/assets/d2c86bcd-49b2-4809-af98-7284b2173b82" />
 
 ##### Maturity of the Design
 Refers to how far along the current design is in the overall design process: _Early_, _Mid_, or _Late_
 
 _**See Section: What Stage in The Design Process Are You In?**_
 
-![Spectrum of Maturity](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig2/AS:299361100681219@1448384656596/The-spectrum-of-the-partner-ability-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-maturity-of-design-dimension" src="https://github.com/user-attachments/assets/3b4aa75d-d8b4-40c9-ae2a-f9bfb502e167" />
 
 ##### Cost
 Refers to the financial price of the materials needed to facilitate a technique.
 
-![Spectrum of Cost](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig4/AS:299361100681222@1448384656711/The-spectrum-of-the-maturity-of-design-dimension-Dimensions-of-the-Technique.png)
+<img width="482" height="150" alt="The-spectrum-of-the-cost-dimension" src="https://github.com/user-attachments/assets/80a8419e-6203-4ab9-a07a-f7345714a59b" />
 
 ##### Portability
 Refers to the physical mobility of the technique or of the artifacts created from the technique. This literally refers to you ability to carry things around, like materials.
 
-![Spectrum of Portability](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig6/AS:299361100681224@1448384656797/The-spectrum-of-the-portability-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-portability-dimension" src="https://github.com/user-attachments/assets/f8ba3e17-071b-4733-b3cf-b05462f6920f" />
 
 ##### Technology Level
 Refers to the sophistication of the technology needed and/or used for the technique.
 
-![Spectrum of Technology](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig7/AS:299361100681225@1448384656857/The-spectrum-of-the-technology-dimension.png)
+<img width="482" height="150" alt="The-spectrum-of-the-technology-dimension" src="https://github.com/user-attachments/assets/ff1e2c68-4bd3-46a1-ae40-f125c63fd69b" />
 
 ##### Physical Interaction
 Refers to how much your participants will move around because of the technique.
 
 _***Note: This may also go hand-in-hand with accommodation for special need participants**_ 
 
-![Spectrum of Physical Interaction](https://www.researchgate.net/profile/Elizabeth-Foss-2/publication/236631644/figure/fig9/AS:299361100681227@1448384656967/Using-the-eight-dimension-of-the-framework-to-classify-two-prior-techniques-in-co-design.png)
+<img width="482" height="150" alt="The-spectrum-of-the-physical-interaction-dimension" src="https://github.com/user-attachments/assets/582f6065-5aee-489f-a4c9-922dd2e3ad17" />
